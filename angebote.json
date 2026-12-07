@@ -1,17 +1,17 @@
 {
  "format": 1,
- "erstellt": "2026-12-08T00:45:42+01:00",
+ "erstellt": "2026-12-08T00:48:51+01:00",
  "hinweis": "Gefilterte Angebote für die private App Grimoire. Ohne Gewähr; maßgeblich ist der Markt.",
  "maerkte": {
   "Aldi Nord": {
    "ok": true,
-   "abgerufen": "2026-12-08T00:45:41+01:00",
+   "abgerufen": "2026-12-08T00:48:49+01:00",
    "quelle": "https://www.aldi-nord.de/angebote.html",
    "anzahl": 16
   },
   "Kaufland": {
    "ok": true,
-   "abgerufen": "2026-12-08T00:45:42+01:00",
+   "abgerufen": "2026-12-08T00:48:51+01:00",
    "quelle": "https://filiale.kaufland.de/angebote/uebersicht.html",
    "anzahl": 16
   }

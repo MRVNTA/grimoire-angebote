@@ -57,7 +57,10 @@ REGELN: list[tuple[str, str, str | None]] = [
     ("zitrone", r"zitronen?\b", r"saft|limo|tee|kuchen|aroma|melisse|gras|pfeffer|torte"),
     ("knoblauch", r"knoblauch", r"baguette|öl|dip|soße|sauce|brot|butter|gewürz"),
     ("apfel", r"\bäpfel\b|tafeläpfel|\bapfel\b", r"saft|mus|chips|kuchen|strudel|schorle|essig|ringe|tasche|rotkohl|tee|gelee"),
-    ("tk_beeren", r"beeren", r"joghurt|kuchen|\beis\b|marmelade|konfitüre|saft|torte|schoko|müsli|tee|riegel|likör|wein|sirup|drink|glas"),
+    ("tk_beeren", r"beeren", r"joghurt|kuchen|\beis\b|marmelade|konfitüre|saft|torte|schoko|müsli|tee|riegel|likör|wein|sirup|drink|glas"
+     # frische Beeren (Schale/Packung) sind keine TK-Beeren: andere Menge, anderer Preis (10.12.2026)
+     # – außer es steht ausdrücklich TK/tiefgekühlt/gefroren dabei
+     r"|^(?!.*(?:\btk\b|tiefkühl|tiefgekühlt|tiefgefroren|gefroren)).*(?:schale|schälchen|packg|packung|körbchen|\bfrisch)"),
 ]
 REGELN_KOMPILIERT = [(z, re.compile(p, re.I), re.compile(n, re.I) if n else None) for z, p, n in REGELN]
 

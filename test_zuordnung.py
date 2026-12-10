@@ -14,6 +14,8 @@ class Zuordnung(unittest.TestCase):
             ("Bio-Tofu natur", "400-g-Packung", "tofu"),
             ("Gemüsebrühe", "290-g-Glas", "gemuesebruehe"),
             ("Himbeeren XXL", "1-kg-Beutel", "tk_beeren"),
+            ("TK Himbeeren", "500-g-Packg.", "tk_beeren"),
+            ("Waldbeeren tiefgefroren", "750-g-Packung", "tk_beeren"),
         ]:
             self.assertEqual(zutat_fuer(name, menge), zutat, name)
 
@@ -22,6 +24,11 @@ class Zuordnung(unittest.TestCase):
             ("Grünkohl mit Kasseler und 4 Mettenden", "800-g-Dose"),
             ("Kartoffelsalat", "1-kg-Becher"),
             ("Erdbeeren", "720-ml-Glas"),
+            # frische Beeren sind keine TK-Beeren
+            ("Erdbeeren", "250-g-Schale"),
+            ("Johannisbeeren rot", "125-g-Schale"),
+            ("DRISCOLL'S Port./marokk. Himbeeren", "125-g-Packg."),
+            ("Heidelbeeren frisch", "500 g"),
             ("Schinken-Zwiebelmettwurst XXL", "250-g-Packung"),
             ("Kräuterbutter", "Rolle"),
             ("Frühlingszwiebeln", "Bund"),

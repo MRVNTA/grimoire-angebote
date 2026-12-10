@@ -1,19 +1,19 @@
 {
  "format": 1,
- "erstellt": "2026-12-08T00:48:51+01:00",
+ "erstellt": "2026-12-10T22:23:14+01:00",
  "hinweis": "Gefilterte Angebote für die private App Grimoire. Ohne Gewähr; maßgeblich ist der Markt.",
  "maerkte": {
   "Aldi Nord": {
    "ok": true,
-   "abgerufen": "2026-12-08T00:48:49+01:00",
+   "abgerufen": "2026-12-10T22:23:13+01:00",
    "quelle": "https://www.aldi-nord.de/angebote.html",
-   "anzahl": 16
+   "anzahl": 15
   },
   "Kaufland": {
    "ok": true,
-   "abgerufen": "2026-12-08T00:48:51+01:00",
+   "abgerufen": "2026-12-10T22:23:14+01:00",
    "quelle": "https://filiale.kaufland.de/angebote/uebersicht.html",
-   "anzahl": 16
+   "anzahl": 15
   }
  },
  "angebote": [
@@ -208,6 +208,17 @@
    "gueltigBis": "2026-12-12"
   },
   {
+   "markt": "Aldi Nord",
+   "zutatId": "paprika",
+   "name": "Gemüsespitzpaprika rot",
+   "marke": null,
+   "menge": "750-g-Beutel",
+   "preisCent": 222,
+   "grundpreis": "2,96 €/kg",
+   "gueltigVon": "2026-12-10",
+   "gueltigBis": "2026-12-12"
+  },
+  {
    "markt": "Kaufland",
    "zutatId": "paprika",
    "name": "Span. Paprika XXL",
@@ -241,41 +252,6 @@
    "menge": "800-g-Schale",
    "preisCent": 129,
    "grundpreis": "1,61 €/kg",
-   "gueltigVon": "2026-12-07",
-   "gueltigBis": "2026-12-12"
-  },
-  {
-   "markt": "Kaufland",
-   "zutatId": "tk_beeren",
-   "name": "DRISCOLL'S Port./marokk. Himbeeren",
-   "marke": null,
-   "menge": "125-g-Packg.",
-   "preisCent": 199,
-   "kartenpreisCent": null,
-   "grundpreis": "1 kg = 15,92 €",
-   "hinweis": null,
-   "gueltigVon": "2026-12-07",
-   "gueltigBis": "2026-12-12"
-  },
-  {
-   "markt": "Aldi Nord",
-   "zutatId": "tk_beeren",
-   "name": "Johannisbeeren rot",
-   "marke": null,
-   "menge": "125-g-Schale",
-   "preisCent": 249,
-   "grundpreis": "19,92 €/kg",
-   "gueltigVon": "2026-12-07",
-   "gueltigBis": "2026-12-12"
-  },
-  {
-   "markt": "Aldi Nord",
-   "zutatId": "tk_beeren",
-   "name": "Erdbeeren",
-   "marke": null,
-   "menge": "250-g-Schale",
-   "preisCent": 279,
-   "grundpreis": "11,16 €/kg",
    "gueltigVon": "2026-12-07",
    "gueltigBis": "2026-12-12"
   },
